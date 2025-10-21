@@ -1,0 +1,11 @@
+services:
+  - type: worker
+    name: telegram-movie-bot
+    env: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: python bot.py
+    envVars:
+      - key: BOT_TOKEN
+        sync: false       # You’ll enter your bot token securely in Render dashboard
+      - key: FORWARD_CHANNEL_ID
+        value: null        # Set to null or -100xxxxxxxxxx if you want forwarding
