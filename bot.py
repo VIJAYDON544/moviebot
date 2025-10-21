@@ -16,8 +16,8 @@ from uuid import uuid4
 # ------------------------------
 # 🔧 Configuration
 # ------------------------------
-BOT_TOKEN = os.getenv("BOT_TOKEN", "YOUR_TELEGRAM_BOT_TOKEN")
-FORWARD_CHANNEL_ID = os.getenv("FORWARD_CHANNEL_ID", None)  # e.g. "-1001234567890"
+BOT_TOKEN = os.getenv("BOT_TOKEN", "6249708273:AAElcFptvu_V0951HHJLulP_d_f6mDFBA60")
+FORWARD_CHANNEL_ID = os.getenv("FORWARD_CHANNEL_ID", "-1003169899337")  # e.g. "-1001234567890"
 
 # Store processed movies in memory (can later move to database)
 processed_movies = {}
